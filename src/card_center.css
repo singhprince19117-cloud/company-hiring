@@ -1,0 +1,32 @@
+.center{
+  height: 200px;
+  border-bottom: 0.5px solid rgb(229, 227, 227);
+}
+
+.center h3{
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+}
+
+.center h2{
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.center h5{
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-weight: 500;
+
+  background-color: rgb(225, 224, 222);
+  padding: 7px 12px;
+
+  border-radius: 10px;
+}
+
+.center span{
+  font-size: small;
+  color: rgba(0,0,0,0.3);
+}
+
+
